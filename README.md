@@ -92,5 +92,3 @@ El trabajo colaborativo se organizó mediante el marco de trabajo **Scrum**, dis
 
 ## 9. Conclusiones
 La aplicación conjunta de UML y Scrum permitió estructurar una solución sólida, modular y completamente trazable frente a la problemática de atención estudiantil. La alineación estricta entre los requisitos funcionales, el comportamiento dinámico, el diseño de clases y el modelo de datos garantiza la integridad de la información histórica, evita conflictos operativos en la gestión de citas y provee indicadores confiables para la toma de decisiones institucionales.
-## 9. Conclusiones
-La aplicación conjunta de UML y Scrum permitió estructurar una solución sólida, modular y completamente trazable frente a la problemática de atención estudiantil. La alineación estricta entre los requisitos funcionales, el comportamiento dinámico, el diseño de clases y el modelo de datos garantiza la integridad de la información histórica, evita conflictos operativos en la gestión de citas y provee indicadores confiables para la toma de decisiones institucionales.
