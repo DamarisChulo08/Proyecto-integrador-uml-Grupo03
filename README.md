@@ -69,9 +69,8 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 1. Descargue o clone este repositorio:
    `https://github.com/DamarisChulo08/Proyecto-integrador-uml-Grupo03.git`
 2. Asegúrese de tener instalado **StarUML versión 5** en su equipo.
-3. Abra StarUML, diríjase a `File > Open...` (`Ctrl + O`).
-4. Navegue hasta la carpeta `02-modelo-uml/` y seleccione el archivo `.mdj`.
-5. Explore cada diagrama desde el panel derecho **Model Explorer**.
+3. Navegue hasta la carpeta `02-modelo-uml/` y seleccione el archivo `.mdj`.
+4. Explore cada diagrama desde el panel derecho **Model Explorer**.
 
 ---
 ### 7. Enlace al mini video
