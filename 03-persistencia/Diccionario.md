@@ -49,3 +49,34 @@
 | **ASIGNACIONSOLICITUD** | `ID_USUARIO` | `INT` | No | Usuario que asigna |
 | **ASIGNACIONSOLICITUD** | `ID_USUARIO_ASIGNADO` | `INT` | No | Usuario asignado |
 | **ASIGNACIONSOLICITUD** | `FECHA_ASIGNACION` | `DATETIME` | No | Fecha de asignación |
+| **ASIGNACIONSOLICITUD** | `FECHA_FINALIZACION` | `DATETIME` | Sí | Fecha de finalización |
+| **ASIGNACIONSOLICITUD** | `OBSERVACION` | `VARCHAR(300)` | Sí | Observaciones a la solicitud |
+| **CITA** | `ID_CITA` | `INT IDENTITY(1,1)` | PK | Identificador de la cita |
+| **CITA** | `ID_SOLICITUD` | `INT` | No | Identificador de la solicitud a la que pertenece la cita |
+| **CITA** | `ID_USUARIO` | `INT` | No | Identificador del usuario que programa o atiende la cita |
+| **CITA** | `FECHA_INICIO` | `DATETIME` | No | Fecha de inicio |
+| **CITA** | `FECHA_FIN` | `DATETIME` | No | Fecha de fin |
+| **CITA** | `ESTADO` | `VARCHAR(30)` | No | Estado (`DEFAULT 'Programada'`) |
+| **CITA** | `OBSERVACION` | `VARCHAR(300)` | Sí | Observación de la cita |
+| **HISTORIALSOLICITUD** | `ID_HISTORIAL` | `INT IDENTITY(1,1)` | PK | Identificador del historial |
+| **HISTORIALSOLICITUD** | `ID_SOLICITUD` | `INT` | No | Identificador de la solicitud a la que pertenece el registro del historial |
+| **HISTORIALSOLICITUD** | `ID_USUARIO` | `INT` | No | Usuario que hizo el cambio |
+| **HISTORIALSOLICITUD** | `ID_ESTADO_ANTERIOR` | `INT` | Sí | Estado anterior |
+| **HISTORIALSOLICITUD** | `ID_ESTADO_NUEVO` | `INT` | Sí | Estado nuevo |
+| **HISTORIALSOLICITUD** | `ACCION` | `VARCHAR(100)` | No | Acción realizada para la solicitud |
+| **HISTORIALSOLICITUD** | `DETALLE` | `NVARCHAR(1000)` | Sí | Detalle de la acción realizada |
+| **HISTORIALSOLICITUD** | `FECHAACCION` | `DATETIME` | No | Fecha de la acción |
+| **ATENCION** | `ID_ATENCION` | `INT IDENTITY(1,1)` | PK | Identificador de la atención que se dio |
+| **ATENCION** | `ID_SOLICITUD` | `INT` | No | Identificador de la solicitud a la que pertenece la atención |
+| **ATENCION** | `ID_USUARIO` | `INT` | No | Usuario que la atendió |
+| **ATENCION** | `RESULTADO` | `VARCHAR(1000)` | No | Resultado de la atención |
+| **ATENCION** | `OBSERVACIONES` | `VARCHAR(1000)` | Sí | Observaciones adicionales |
+| **ATENCION** | `FECHA_ATENCION` | `DATETIME` | No | Fecha de la atención |
+| **ATENCION** | `TIPO_CIERRE` | `VARCHAR(50)` | Sí | Tipo de cierre |
+| **NOTIFICACION** | `ID_NOTIFICACION` | `INT IDENTITY(1,1)` | PK | Identificador de la notificación generada |
+| **NOTIFICACION** | `ID_USUARIO` | `INT` | No | Identificador del usuario destinatario de la notificación |
+| **NOTIFICACION** | `ID_SOLICITUD` | `INT` | Sí | Identificador de la solicitud asociada a la notificación |
+| **NOTIFICACION** | `MENSAJE` | `NVARCHAR(500)` | No | Mensaje de la notificación |
+| **NOTIFICACION** | `FECHA_ENVIO` | `DATETIME` | No | Fecha de envío |
+| **NOTIFICACION** | `VISTA` | `BIT` | No | Si fue vista (`DEFAULT 0`) |
+```[cite: 18, 19]
