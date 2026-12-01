@@ -209,18 +209,3 @@ Esta matriz relaciona los requisitos funcionales con los casos de uso propuestos
 | UC-07 | Administrar usuarios y permisos | Administrador | Gestiona cuentas, roles, permisos y parámetros. |
 | UC-08 | Enviar notificación | Sistema / Servicio externo de notificaciones | Solicita el envío de avisos por eventos relevantes del sistema. |
 | UC-09 | Generar reportes | Coordinador | Obtiene reportes de solicitudes, tiempos de atención y carga de trabajo. |
-
-## 14. Consideraciones para el diagrama UML de casos de uso
-
-- El límite del sistema debe identificarse con el nombre **Sistema Integral de Gestión de Atención Universitaria**.
-- Los actores deben ubicarse fuera del límite del sistema.
-- Los casos de uso deben representarse con verbos y nombres claros.
-- Las asociaciones actor–caso de uso deben reflejar quién participa en cada función.
-- Las relaciones `<<include>>` y `<<extend>>` solo se deben utilizar cuando exista una dependencia o comportamiento opcional real; no se deben agregar únicamente para adornar el diagrama.
-- El servicio externo de notificaciones se representa como actor externo si la solución contempla su integración.
-- El diagrama debe ser consistente con los requisitos funcionales y con las reglas de negocio documentadas.
----
-
-## Referencia del proyecto
-
-Documento base: *Proyecto Integrador Grupal – Análisis, modelado y diseño de un sistema de información utilizando UML*, AYDS-I, 2026. El análisis se elaboró a partir del problema, alcance funcional, actores, reglas de negocio y entregables definidos en la guía del proyecto.
