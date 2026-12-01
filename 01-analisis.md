@@ -219,20 +219,6 @@ Esta matriz relaciona los requisitos funcionales con los casos de uso propuestos
 - Las relaciones `<<include>>` y `<<extend>>` solo se deben utilizar cuando exista una dependencia o comportamiento opcional real; no se deben agregar únicamente para adornar el diagrama.
 - El servicio externo de notificaciones se representa como actor externo si la solución contempla su integración.
 - El diagrama debe ser consistente con los requisitos funcionales y con las reglas de negocio documentadas.
-
-## 15. Validación del análisis
-
-Antes de integrar esta sección al repositorio, el equipo deberá revisar y confirmar:
-
-- Que los requisitos reflejen las funciones acordadas para el sistema.
-- Que no existan requisitos repetidos, contradictorios o fuera del alcance.
-- Que los actores tengan responsabilidades claras.
-- Que las reglas de negocio sean compatibles con los casos de uso.
-- Que cada requisito funcional pueda relacionarse con uno o más casos de uso.
-- Que los criterios de aceptación permitan comprobar el comportamiento esperado.
-- Que las decisiones propuestas (por ejemplo, tiempo objetivo de respuesta) sean aceptadas por el equipo.
-- Que el diagrama de casos de uso sea consistente con el resto de los modelos UML.
-
 ---
 
 ## Referencia del proyecto
