@@ -30,15 +30,15 @@
 * **Objetivo:** Traducir el modelo de clases a un esquema relacional normalizado y asegurar trazabilidad.
 * **Tareas realizadas:**
   * Diseño del Modelo Lógico de Datos en 3FN y Diccionario de Datos de las 13 tablas (`Oscar Josue Pleitez Lopez`).
-  * Elaboración de Matriz de Trazabilidad entre requisitos, UML y tablas (`Jose Francisco Martinez Ramos` / `Axel Rodrigo Rodas Serrano`).
+  * Elaboración de Matriz de Trazabilidad entre requisitos, UML y tablas (`Jose Francisco Martinez Ramos`).
 * **Incremento:** Modelo de persistencia, diccionario de datos completo y trazabilidad verificada.
 * **Seguimiento:** Se verificó correspondencia 1 a 1 entre las clases del dominio y las tablas relacionales (`ESTUDIANTE`, `USUARIO`, `SOLICITUD`, `CITA`, `HISTORIALSOLICITUD`, `ATENCION`, `NOTIFICACION`).
 
 ### Sprint 5: Validación y Presentación
 * **Objetivo:** Auditar la calidad integral, documentar decisiones de diseño y preparar los entregables finales en GitHub.
 * **Tareas realizadas:**
-  * Documentación de decisiones de calidad, escalabilidad y mantenibilidad (`Victor Daniel Escobar Morán` / `Axel Rodrigo Rodas Serrano`).
-  * Revisión de formato APA 7ma Edición, estructura del repositorio y `README.md` (`Axel Rodrigo Rodas Serrano` / `Julia Damaris Ruiz Chulo`).
+  * Documentación de decisiones de calidad, escalabilidad y mantenibilidad (`Victor Daniel Escobar Morán`).
+  * Revisión de formato APA 7ma Edición, estructura del repositorio y `README.md` ( `Julia Damaris Ruiz Chulo`).
   * Producción del video explicativo de 2 minutos y presentación para defensa (`Todo el equipo`).
 * **Incremento:** Repositorio público completo, video MP4 y presentación final lista para Microsoft Teams.
 * **Seguimiento:** Integración final completada y verificada en modo incógnito antes de la fecha límite.
