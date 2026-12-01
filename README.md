@@ -74,13 +74,18 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 5. Explore cada diagrama desde el panel derecho **Model Explorer**.
 
 ---
+### 7. Enlace al mini video
+* **Enlace del Video:** 
+* **Estado:** Permisos de visualización habilitados.
 
-## 7. Descripción Breve del Modelo de Datos
+---
+
+## 8. Descripción Breve del Modelo de Datos
 La capa de persistencia sigue un modelo relacional normalizado en Tercera Forma Normal (3FN), derivado directamente del diagrama de clases integrado para garantizar coherencia estructural. Las entidades principales son `USUARIO`, `ROL`, `ESTUDIANTE`, `PERSONAL_ATENCION`, `CATEGORIA_SOLICITUD`, `SOLICITUD`, `CITA`, `HISTORIAL_SOLICITUD` y `NOTIFICACION`. Se asegura la integridad referencial y de dominio mediante claves primarias (PK), claves foráneas (FK), restricciones `UNIQUE` (como el carnet estudiantil y correo institucional) y registro automático en el historial ante cualquier cambio de estado o asignación.
 
 ---
 
-## 8. Resumen de Metodología Scrum
+## 9. Resumen de Metodología Scrum
 El trabajo colaborativo se organizó mediante el marco de trabajo **Scrum**, distribuido en **5 Sprints iterativos** con entregas incrementales y trazables:
 * **Sprint 1 (Requisitos y Alcance):** Análisis del problema, identificación de actores, definición de requisitos funcionales y no funcionales, reglas de negocio y casos de uso.
 * **Sprint 2 (Comportamiento):** Modelado dinámico del sistema mediante diagramas de actividad, secuencia, comunicación y máquina de estados.
@@ -90,5 +95,5 @@ El trabajo colaborativo se organizó mediante el marco de trabajo **Scrum**, dis
 
 ---
 
-## 9. Conclusiones
+## 10. Conclusiones
 La aplicación conjunta de UML y Scrum permitió estructurar una solución sólida, modular y completamente trazable frente a la problemática de atención estudiantil. La alineación estricta entre los requisitos funcionales, el comportamiento dinámico, el diseño de clases y el modelo de datos garantiza la integridad de la información histórica, evita conflictos operativos en la gestión de citas y provee indicadores confiables para la toma de decisiones institucionales.
