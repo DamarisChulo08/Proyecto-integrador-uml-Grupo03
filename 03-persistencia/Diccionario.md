@@ -49,10 +49,3 @@
 | **ASIGNACIONSOLICITUD** | `ID_USUARIO` | `INT` | No | Usuario que asigna |
 | **ASIGNACIONSOLICITUD** | `ID_USUARIO_ASIGNADO` | `INT` | No | Usuario asignado |
 | **ASIGNACIONSOLICITUD** | `FECHA_ASIGNACION` | `DATETIME` | No | Fecha de asignación |
-| **ASIGNACIONSOLICITUD** | `FECHA_FINALIZACION` | `DATETIME` | Sí | Fecha de finalización |
-| **ASIGNACIONSOLICITUD** | `OBSERVACION` | `VARCHAR(300)` | Sí | Observaciones a la solicitud |
-| **CITA** | `ID_CITA` | `INT IDENTITY(1,1)` | PK | Identificador de la cita |
-| **CITA** | `ID_SOLICITUD` | `INT` | No | Identificador de la solicitud a la que pertenece la cita |
-| **CITA** | `ID_USUARIO` | `INT` | No | Identificador del usuario que programa o atiende la cita |
-| **CITA** | `FECHA_INICIO
-
