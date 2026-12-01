@@ -43,9 +43,9 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 | `[Nombre Completo 3]` | `[Carnet]` | Analista de Procesos e Interacciones | Modelado de casos de uso, actividad, secuencia, comunicación y máquina de estados. |
 | `[Nombre Completo 4]` | `[Carnet]` | Diseñador de Datos y Persistencia | Diseño del modelo lógico de datos, diccionario de datos, normalización y script SQL. |
 | `[Nombre Completo 5]` | `[Carnet]` | Scrum Master y Coordinador | Gestión de Product Backlog, Sprint Backlogs, seguimiento de avances, impedimentos y retrospectiva. |
-| `[Nombre Completo 6]` | `[Carnet]` | Responsable de Calidad, Integración y Documentación | Validación de consistencia, aplicación de norma APA 7ma Edición, integración del repositorio y README. |
+| `[Julia Damaris Ruiz Chulo]` | `[17-2493-2026]` | Responsable de Calidad, Integración y Documentación | Validación de consistencia, aplicación de norma APA 7ma Edición, integración del repositorio y README. |
 
-*(Nota: Ajustar filas si algún integrante asume roles combinados).*
+
 
 ---
 
