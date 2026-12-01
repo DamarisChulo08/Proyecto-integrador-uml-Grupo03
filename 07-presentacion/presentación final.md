@@ -5,14 +5,6 @@
 
 ---
 
-## Información General del Entregable
-* **Proyecto:** Sistema Integral de Gestión de Atención Universitaria (SIGAU)
-* **Asignatura:** Análisis y Diseño de Sistemas I (AYDS-I) – Lenguaje Unificado de Modelado
-* **Equipo:** Grupo 03
-* **Propósito:** Material visual de apoyo para la defensa técnica de 25 minutos y respaldo de la estructura arquitectónica, modelado UML, persistencia en SQL Server y gestión ágil bajo Scrum.
-
----
-
 ## Estructura de la Defensa (25 Minutos)
 
 | Tiempo | Bloque de Exposición | Contenido Cubierto |
