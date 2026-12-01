@@ -68,3 +68,26 @@ proyecto-integrador-uml-[nombreGrupo]/
 ├── 05-validacion/        # Informe de validación de modelos y decisiones de calidad
 ├── 06-video/             # Video explicativo obligatorio de 2 minutos (MP4)
 └── 07-presentacion/      # Diapositivas para la defensa técnica en Microsoft Teams
+
+## 6. Instrucciones para Abrir el Proyecto UML (`.mdj`)
+1. Descargue o clone este repositorio:
+   ```bash
+   git clone [https://github.com/](https://github.com/)[usuario]/proyecto-integrador-uml-[nombreGrupo].git
+
+## 7. Descripción Breve del Modelo de Datos
+La capa de persistencia sigue un modelo relacional normalizado en Tercera Forma Normal (3FN), derivado directamente del diagrama de clases integrado para garantizar coherencia estructural. Las entidades principales son `USUARIO`, `ROL`, `ESTUDIANTE`, `PERSONAL_ATENCION`, `CATEGORIA_SOLICITUD`, `SOLICITUD`, `CITA`, `HISTORIAL_SOLICITUD` y `NOTIFICACION`. Se asegura la integridad referencial y de dominio mediante claves primarias (PK), claves foráneas (FK), restricciones `UNIQUE` (como el carnet estudiantil y correo institucional) y registro automático en el historial ante cualquier cambio de estado o asignación.
+
+---
+
+## 8. Resumen de Metodología Scrum
+El trabajo colaborativo se organizó mediante el marco de trabajo **Scrum**, distribuido en **5 Sprints iterativos** con entregas incrementales y trazables:
+* **Sprint 1 (Requisitos y Alcance):** Análisis del problema, identificación de actores, definición de requisitos funcionales y no funcionales, reglas de negocio y casos de uso.
+* **Sprint 2 (Comportamiento):** Modelado dinámico del sistema mediante diagramas de actividad, secuencia, comunicación y máquina de estados.
+* **Sprint 3 (Estructura y Arquitectura):** Construcción del diagrama de clases integrado, organización modular en paquetes, componentes y despliegue.
+* **Sprint 4 (Persistencia e Integración):** Diseño del modelo lógico de datos, diccionario de datos, script SQL y matriz de trazabilidad.
+* **Sprint 5 (Validación y Presentación):** Auditoría de consistencia entre artefactos, documentación de decisiones de calidad (APA 7ma Ed.), grabación del mini video de 2 minutos y preparación de la defensa técnica.
+
+---
+
+## 9. Conclusiones
+La aplicación conjunta de UML y Scrum permitió estructurar una solución sólida, modular y completamente trazable frente a la problemática de atención estudiantil. La alineación estricta entre los requisitos funcionales, el comportamiento dinámico, el diseño de clases y el modelo de datos garantiza la integridad de la información histórica, evita conflictos operativos en la gestión de citas y provee indicadores confiables para la toma de decisiones institucionales.
