@@ -33,20 +33,14 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 * Generación de reportes operativos (volumen de solicitudes, tiempos de atención y carga de trabajo).
 
 ---
+## 3. 👥 Integrantes y Roles
 
-## 3. Integrantes y Roles Laborales
-
-| Integrante | Carnet | Rol Laboral | Responsabilidades Principales |
-| :--- | :--- | :--- | :--- |
-| `[Nombre Completo 1]` | `[Carnet]` | Analista de Sistemas y Requisitos | Definición de problema, alcance, requisitos, reglas de negocio, criterios de aceptación y matriz de trazabilidad. |
-| `[Nombre Completo 2]` | `[Carnet]` | Arquitecto de Software y Modelador UML | Diseño de estructura estática, paquetes, componentes, despliegue y coherencia arquitectónica. |
-| `[Nombre Completo 3]` | `[Carnet]` | Analista de Procesos e Interacciones | Modelado de casos de uso, actividad, secuencia, comunicación y máquina de estados. |
-| `[Nombre Completo 4]` | `[Carnet]` | Diseñador de Datos y Persistencia | Diseño del modelo lógico de datos, diccionario de datos, normalización y script SQL. |
-| `[Nombre Completo 5]` | `[Carnet]` | Scrum Master y Coordinador | Gestión de Product Backlog, Sprint Backlogs, seguimiento de avances, impedimentos y retrospectiva. |
-| `[Julia Damaris Ruiz Chulo]` | `[17-2493-2026]` | Responsable de Calidad, Integración y Documentación | Validación de consistencia, aplicación de norma APA 7ma Edición, integración del repositorio y README. |
-
-
-
+| Nombre | Rol | Carnet |
+| :--- | :--- | :--- |
+| **Jose Francisco Martinez Ramos** | Analista de Sistemas y Requisitos | 27-5393-2018 |
+| **Victor Daniel Escobar Morán** | Arquitecto de Software y Modelador UML | 25-1473-2025 |
+| **Oscar Josue Pleitez Lopez** | Diseñador de Datos y Persistencia / Analista de Procesos | 27-0649-2026 |
+| **Julia Damaris Ruiz Chulo** | Scrum Master y Coordinador  | 17-2493-2026 |
 ---
 
 ## 4. Herramientas Utilizadas
