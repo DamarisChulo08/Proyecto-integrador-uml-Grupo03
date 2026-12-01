@@ -67,7 +67,7 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 
 ## 6. Instrucciones para Abrir el Proyecto UML (`.mdj`)
 1. Descargue o clone este repositorio:
-   `git clone https://github.com/[usuario]/proyecto-integrador-uml-grupo03.git`
+   `https://github.com/DamarisChulo08/Proyecto-integrador-uml-Grupo03.git`
 2. Asegúrese de tener instalado **StarUML versión 5** en su equipo.
 3. Abra StarUML, diríjase a `File > Open...` (`Ctrl + O`).
 4. Navegue hasta la carpeta `02-modelo-uml/` y seleccione el archivo `.mdj`.
