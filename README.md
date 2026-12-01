@@ -75,7 +75,7 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 
 ---
 ### 7. Enlace al mini video
-* **Enlace del Video:** 
+* **Enlace del Video:** https://mailutecedusv-my.sharepoint.com/:v:/g/personal/1724932026_mail_utec_edu_sv/IQCW7EaRKKskSqIv7pf2JwYrAVJFwSz8iHa8YygvnD3QRyA?e=FfgXWi
 * **Estado:** Permisos de visualización habilitados.
 
 ---
