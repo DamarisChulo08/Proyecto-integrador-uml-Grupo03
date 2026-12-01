@@ -5,9 +5,10 @@
 
 **Asignatura:** Lenguaje Unificado Modelado (UML)  
 **Sección:** 01  
-**Práctica:** Modelado Dinámico con Diagramas de Máquinas de Estado UML en StarUML  
-**Proyecto:** Equipo_03_LogiFlow360_AnalisisEstados  
-**Fecha de Entrega:** San Salvador, 22 de octubre  
+**Práctica:** Proyecto integrador Grupal
+**Proyecto:** Sistema Integral de Gestión de Atención Universitaria (SIGAU)  
+**Grupo:** 03
+**Fecha de Entrega:** San Salvador, 1 de Diciembre
 
 ---
 
