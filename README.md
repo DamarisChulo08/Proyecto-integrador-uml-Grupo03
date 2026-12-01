@@ -45,9 +45,9 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 
 ## 4. Herramientas Utilizadas
 * **Modelado UML:** StarUML versión 5.x (`.mdj`)
-* **Control de Versiones y Entrega:** Git & GitHub
-* **Documentación:** `[Microsoft Word / Google Docs / LaTeX]` (Norma APA 7ma Edición)
-* **Base de Datos (Diseño/Script):** `[PostgreSQL / MySQL / SQL Server]`
+* **Control de Versiones y Entrega:** GitHub
+* **Documentación:** Markdown
+
 
 ---
 
