@@ -1,4 +1,4 @@
-[SISTEMA UNIVERSITARIO.sql](https://github.com/user-attachments/files/35655437/SISTEMA.UNIVERSITARIO.sql)
+
 
 <img width="1433" height="987" alt="Modelo logico 5 ev" src="https://github.com/user-attachments/assets/1719b522-2042-4dda-a4d6-9866a414d7b7" />
 
