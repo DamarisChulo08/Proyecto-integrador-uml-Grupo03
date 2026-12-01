@@ -53,22 +53,26 @@ Analizar, modelar y diseñar mediante UML una solución integral para la gestió
 
 ## 5. Estructura del Repositorio e Índice de Entregables
 
-```text
-proyecto-integrador-uml-[nombreGrupo]/
-├── README.md
-├── 01-analisis/          # Documento de análisis (APA 7), requisitos, reglas y trazabilidad
-├── 02-modelo-uml/        # Archivo editable StarUML (.mdj) y diagramas exportados (PNG/SVG)
-├── 03-persistencia/      # Modelo lógico de datos, diccionario de datos y script SQL
-├── 04-scrum/             # Product Backlog, Sprint Backlogs (1-5) y Retrospectiva
-├── 05-validacion/        # Informe de validación de modelos y decisiones de calidad
-├── 06-video/             # Video explicativo obligatorio de 2 minutos (MP4)
-└── 07-presentacion/      # Diapositivas para la defensa técnica en Microsoft Teams
+    proyecto-integrador-uml-grupo03/
+    ├── README.md
+    ├── 01-analisis/          # Documento de análisis (APA 7), requisitos, reglas y trazabilidad
+    ├── 02-modelo-uml/        # Archivo editable StarUML (.mdj) y diagramas exportados (PNG/SVG)
+    ├── 03-persistencia/      # Modelo lógico de datos, diccionario de datos y script SQL
+    ├── 04-scrum/             # Product Backlog, Sprint Backlogs (1-5) y Retrospectiva
+    ├── 05-validacion/        # Informe de validación de modelos y decisiones de calidad
+    ├── 06-video/             # Video explicativo obligatorio de 2 minutos (MP4)
+    └── 07-presentacion/      # Diapositivas para la defensa técnica en Microsoft Teams
+
 ---
 
 ## 6. Instrucciones para Abrir el Proyecto UML (`.mdj`)
 1. Descargue o clone este repositorio:
-   ```bash
-   git clone [https://github.com/](https://github.com/)[usuario]/proyecto-integrador-uml-[nombreGrupo].git
+   `git clone https://github.com/[usuario]/proyecto-integrador-uml-grupo03.git`
+2. Asegúrese de tener instalado **StarUML versión 5** en su equipo.
+3. Abra StarUML, diríjase a `File > Open...` (`Ctrl + O`).
+4. Navegue hasta la carpeta `02-modelo-uml/` y seleccione el archivo `.mdj`.
+5. Explore cada diagrama desde el panel derecho **Model Explorer**.
+
 ---
 
 ## 7. Descripción Breve del Modelo de Datos
@@ -86,5 +90,7 @@ El trabajo colaborativo se organizó mediante el marco de trabajo **Scrum**, dis
 
 ---
 
+## 9. Conclusiones
+La aplicación conjunta de UML y Scrum permitió estructurar una solución sólida, modular y completamente trazable frente a la problemática de atención estudiantil. La alineación estricta entre los requisitos funcionales, el comportamiento dinámico, el diseño de clases y el modelo de datos garantiza la integridad de la información histórica, evita conflictos operativos en la gestión de citas y provee indicadores confiables para la toma de decisiones institucionales.
 ## 9. Conclusiones
 La aplicación conjunta de UML y Scrum permitió estructurar una solución sólida, modular y completamente trazable frente a la problemática de atención estudiantil. La alineación estricta entre los requisitos funcionales, el comportamiento dinámico, el diseño de clases y el modelo de datos garantiza la integridad de la información histórica, evita conflictos operativos en la gestión de citas y provee indicadores confiables para la toma de decisiones institucionales.
