@@ -8,7 +8,7 @@
 * **Práctica:** Proyecto Integrador Grupal
 * **Proyecto:** Sistema Integral de Gestión de Atención Universitaria (SIGAU)
 * **Grupo:** 03
-* **Fecha de Entrega:** San Salvador, 30 de noviembre de 2026
+* **Fecha de Entrega:** San Salvador, 1 de diciembre del 2026
 
 ---
 
